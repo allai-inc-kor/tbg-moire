@@ -1,0 +1,5 @@
+include README.md README.ko.md DEPENDENCIES.md requirements-reproduce.txt .gitignore
+recursive-include docs *.md
+recursive-include tests *.py
+recursive-include .github *.yml
+recursive-include src/graphene_repro/data *.csv *.json

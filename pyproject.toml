@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graphene-repro"
+version = "0.1.0"
+description = "Reproducible rigid twisted-bilayer graphene registry analysis and Warp benchmarks"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["warp-lang==1.13.0", "numpy>=1.24,<3", "matplotlib>=3.7,<4"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9"]
+
+[project.scripts]
+graphene-repro = "graphene_repro.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+graphene_repro = ["data/*.csv", "data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
