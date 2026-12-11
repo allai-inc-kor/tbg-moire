@@ -33,9 +33,9 @@ def demo_plot(arrays, summary, path):
 
 def figure3(angle_rows, size_rows, path, label):
     fig, axes = plt.subplots(1, 2, figsize=(10, 4.5), constrained_layout=True)
-    for ax, rows, key, xlabel in zip(axes, [angle_rows, size_rows], ["theta_deg", "atoms_per_layer"], ["Twist angle (degrees)", "Atoms per layer (millions)"]):
+    for ax, rows, key, xlabel in zip(axes, [angle_rows, size_rows], ["theta_deg", "total_atoms"], ["Twist angle (degrees)", "Total atoms in both layers (millions)"]):
         x = np.array([float(r[key]) for r in rows])
-        if key == "atoms_per_layer":
+        if key == "total_atoms":
             x /= 1e6
         theory = np.array([float(r["theory_A"]) for r in rows])
         ax.plot(x, theory, "k--", label="Theory")

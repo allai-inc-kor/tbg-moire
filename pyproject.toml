@@ -5,10 +5,16 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "graphene-repro"
 version = "0.1.0"
+authors = [{name = "ALL.AI Inc."}]
 description = "Reproducible rigid twisted-bilayer graphene registry analysis and Warp benchmarks"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["warp-lang==1.13.0", "numpy>=1.24,<3", "matplotlib>=3.7,<4"]
+
+[project.urls]
+Repository = "https://github.com/allai-inc-kor/tbg-moire"
+Paper = "https://arxiv.org/abs/2611.36624v1"
+Documentation = "https://github.com/allai-inc-kor/tbg-moire/blob/main/README.md"
 
 [project.optional-dependencies]
 test = ["pytest>=8,<9"]

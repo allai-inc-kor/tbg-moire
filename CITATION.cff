@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the associated paper when using these methods or reference data,
+  and record the repository URL and exact commit used for reproducibility.
+type: software
+title: "TBG-Moiré: reproducible atom-resolved twisted bilayer graphene analysis"
+authors:
+  - name: "ALL.AI Inc."
+version: "0.1.0"
+url: "https://github.com/allai-inc-kor/tbg-moire"
+repository-code: "https://github.com/allai-inc-kor/tbg-moire"
+preferred-citation:
+  type: article
+  title: "A GPU-Native Atom-Resolved Framework for Moiré Analysis of Twisted Bilayer Graphene"
+  authors:
+    - family-names: Kim
+      given-names: Seongin
+    - family-names: Kim
+      given-names: Yong-Gak
+    - family-names: Choi
+      given-names: Sungho
+    - family-names: Wang
+      given-names: Jinyeong
+    - family-names: Lee
+      given-names: Sangyun
+  year: 2026
+  month: 11
+  journal: arXiv
+  notes: "Preprint, arXiv:2611.36624v1, submitted 26 November 2026."
+  url: "https://arxiv.org/abs/2611.36624v1"

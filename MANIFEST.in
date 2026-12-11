@@ -1,4 +1,4 @@
-include README.md README.ko.md DEPENDENCIES.md requirements-reproduce.txt .gitignore
+include README.md README.ko.md DEPENDENCIES.md CITATION.cff requirements-reproduce.txt .gitignore
 recursive-include docs *.md
 recursive-include tests *.py
 recursive-include .github *.yml

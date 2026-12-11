@@ -41,6 +41,14 @@ consistency within the rigid model and does not validate relaxed/defective syste
 
 ## Fig. 3
 
+The size axis in Fig. 3(b), including its error inset, uses the **total atom
+count in both layers**, `12 * (shell_radius + 1)^2`, following the caption of
+[arXiv:2611.36624v1](https://arxiv.org/html/2611.36624v1). The size sweep therefore
+runs from 50,700 total atoms at s=64 to 1,236,492 at s=320. Both fresh computations
+and reference-data replots use this convention. The initial repository candidate
+used `6 * (shell_radius + 1)^2` on that axis; correcting the presentation does
+not change any structures, length measurements or bundled CSV data.
+
 | Reference CSV | Scope |
 | --- | --- |
 | `fig3_angle_reference.csv` | s=320, 31 sampled angles from 0.5° through 3.0° |
