@@ -3,6 +3,7 @@ message: >-
   Please cite the associated paper when using these methods or reference data,
   and record the repository URL and exact commit used for reproducibility.
 type: software
+license: AGPL-3.0-only
 title: "TBG-Moiré: reproducible atom-resolved twisted bilayer graphene analysis"
 authors:
   - name: "ALL.AI Inc."

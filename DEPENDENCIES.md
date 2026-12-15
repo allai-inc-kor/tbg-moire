@@ -34,9 +34,7 @@ vendor procedure. See the [Warp installation guide](https://nvidia.github.io/war
 
 ## Scope of this notice
 
-The eventual project license will apply only to the material it expressly
-covers and for which the licensor has the necessary rights. It will not replace
-the terms of separately installed dependencies. This file identifies external
-dependencies; it is not a substitute for their license texts when redistributing
-them. Separate installation does not, by itself, settle compatibility or whether
-components form a combined work. Project licensing is still pending.
+The project's AGPL and any separate agreement with ALL.AI do not replace
+third-party terms. This overview does not substitute for required notices
+when redistributing dependencies. Separate installation alone does not
+determine whether components form a combined work.

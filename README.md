@@ -1,7 +1,6 @@
 # TBG-Moiré
 
-**Private research preview; project licensing is pending.** This repository has
-not been released publicly and does not yet grant a project license.
+[GNU AGPL v3 only](LICENSE.txt) · [Alternative commercial terms](LICENSE-COMMERCIAL.md)
 
 Scientific-core companion to **Seongin Kim, Yong-Gak Kim, Sungho Choi,
 Jinyeong Wang and Sangyun Lee**, [*A GPU-Native Atom-Resolved Framework for
@@ -183,7 +182,7 @@ Also record the repository URL and the exact commit used for your calculations
 no public release tag or software archive DOI has been assigned. Citation
 metadata does not grant a software license.
 
-## Source and release status
+## Source provenance
 
 The backend is extracted from the corrected November 2026 implementation.
 All retained calculation functions have the same AST as the validated source;
@@ -191,12 +190,17 @@ unused functions and state buffers were removed. See
 [`src/graphene_repro/data/provenance.json`](src/graphene_repro/data/provenance.json)
 for hashes, retained functions and reference environment.
 
-This is a private research preview. The maintainer must confirm the licensing
-policy, distribution rights for code and reference data, and any relevant
-dependency-combination permissions, then add the adopted `LICENSE.txt`, package
-license metadata and public-release identifiers before public distribution.
-The paper citation is provided above; project licensing remains unassigned.
-NVIDIA Warp and other dependencies are installed separately under their own
-terms; [DEPENDENCIES.md](DEPENDENCIES.md) identifies the direct dependencies.
-Source separation alone is not a finding about license compatibility.
+## License
 
+Copyright (c) 2026 ALL.AI Inc.
+
+Unless otherwise marked, the original TBG-Moiré code, scripts, tests,
+documentation and bundled reference data are available under the
+[GNU Affero General Public License, version 3 only](LICENSE.txt)
+(`AGPL-3.0-only`) to the extent covered by copyright. Third-party materials
+retain their own terms. See [external dependencies](DEPENDENCIES.md).
+
+Academic and commercial users can use the project under the AGPL without
+paying ALL.AI or signing a separate agreement. Academic citation is requested,
+not an additional license condition. For permissions beyond the AGPL,
+see [commercial licensing](LICENSE-COMMERCIAL.md).
